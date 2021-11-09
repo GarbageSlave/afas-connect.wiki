@@ -20,11 +20,11 @@ const AfasService = new Profit({
   envType: 'production'
 })
 ```
-+ Added the InsiteConnector
++ Added the **InsiteConnector**
 With this new connector you can get a users profile and request OTPs
 
 ## 1.2.0
-+ Added the SoapConnector
++ Added the **SoapConnector**
 With this new connector you can make use of SOAP capabilities
 
 * Minor script changes
