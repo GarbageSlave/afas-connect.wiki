@@ -1,3 +1,6 @@
+## 2.0.1
+* Minor change to handling responses to be less prone to throwing errors
+
 ## 2.0.0
 First breaking change
 - Changed apiKey -> token
